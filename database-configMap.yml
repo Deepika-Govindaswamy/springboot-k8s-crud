@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: database-config
+
+data:
+  database-url: jdbc:postgresql://postgres:5432/product-details?connectTimeout=10&socketTimeout=10&useSSL=false
+  database-name: product-details
